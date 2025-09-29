@@ -1,0 +1,26 @@
+# Core CrewAI dependencies
+crewai==0.28.8
+crewai-tools==0.1.6
+langchain-openai==0.1.7
+
+# Streamlit for UI
+streamlit==1.32.0
+
+# YouTube transcript extraction
+youtube-transcript-api==0.6.2
+yt-dlp==2023.12.30
+beautifulsoup4==4.12.3
+
+# PDF generation
+reportlab==4.1.0
+
+# Environment and utilities
+python-dotenv==1.0.1
+requests==2.31.0
+
+# LangChain dependencies (if needed)
+langchain==0.1.16
+langchain-community==0.0.34
+
+# Optional: Enhanced parsing
+lxml==5.1.0
